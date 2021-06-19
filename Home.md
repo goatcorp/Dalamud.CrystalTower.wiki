@@ -1,0 +1,1 @@
+Dalamud.CrystalTower contains plugin system abstractions for Dalamud for easier plugin development. General usage can be found in this wiki.
